@@ -4,4 +4,4 @@
 * twitter: https://twitter.com/daegon137
 * メール: daegon.dhsk at outlook.com
 
-のどちらかを通じて気軽にご連絡ください。  
+のどちらかを通じていつだって気軽にご連絡ください。  
