@@ -57,7 +57,7 @@ __注：__シナリオテキストの中間・後に命令入力の場合、
 ~//シナリオ適用完了
 //お疲れ様です！
 ```    
-![](https://raw.github.com/hsdk123/Light.vn/master/screenshots(tut)/light_vn_tut01.01.png)  
+![](https://raw.github.com/hsdk123/Light.vn/master/screenshots(tut)/light_tut151107.png)  
   
 エディターの1行をクリックし、「F5」キーを押してみるとスクリプトのテストプレイが開始し、  
 （同じく「F5」キーを押す事でテストプレイは終了）  
@@ -112,7 +112,7 @@ __注__：エディター上で`F5`を押すと其の行からテストプレイ
 //お疲れ様です！
 ```  
 
-![](https://raw.github.com/hsdk123/Light.vn/master/screenshots(tut)/light_vn_tut01.01.png)   
+![](https://raw.github.com/hsdk123/Light.vn/master/screenshots(tut)/light_tut151107_1.png)    
   
 `.`文字による改行もちゃんと作動しており、エディター上で`F5`を押してみると
 Light.vnが「何故だかは忘れている。」行で待機する事も確認可能です。  
