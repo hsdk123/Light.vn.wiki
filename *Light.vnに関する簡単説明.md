@@ -6,11 +6,11 @@ Light.vn 1.0.1に基づいた内容となります。
 ####実行可能ファイル
 * __Light.exe__  
 ![](https://raw.github.com/hsdk123/Light.vn/master/screenshots(tut)/light_tut151110.png)  
-ノベルプログラム。ウインドウ上段にノベル名と使用中のLight.vnバージョンが書かれてあります。
+ノベルプログラム。ウインドウ上段にノベル名と使用中のLight.vnバージョンが書かれてあります。エンジンが最新バージョンがどうか確認するに有用なので、バグ等発生する際は先ずエンジンバージョンをご確認いただければ幸いです。
   
 * __LightEditor.exe__  
 ![](https://raw.github.com/hsdk123/Light.vn/master/screenshots(tut)/light_tut151110_1.png)  
-ノベル製作の為のエディター
+ノベル製作の為のエディター。右にスクリプト、左にリアルタイムプレビュー画面、左下に簡易操作ボタンとコマンド目録などがあります。
   
 ---
 ####プロジェクトフォルダー構成
