@@ -5,9 +5,11 @@ Light.vn 1.0.1に基づいた内容となります。
 ---
 ####実行可能ファイル
 * __Light.exe__  
+![](https://raw.github.com/hsdk123/Light.vn/master/screenshots(tut)/light_tut151110.png)  
 ノベルプログラム
   
 * __LightEditor.exe__  
+![](https://raw.github.com/hsdk123/Light.vn/master/screenshots(tut)/light_tut151110_1.png)  
 ノベル製作の為のエディター
   
 ---
