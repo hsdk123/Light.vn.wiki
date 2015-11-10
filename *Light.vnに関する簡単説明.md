@@ -20,28 +20,28 @@ Light.vn 1.0.1に基づいた内容となります。
 背景音楽が入るフォルダー [(関連コマンド目録)](https://github.com/hsdk123/Light.vn/wiki/a.-%E7%B4%A0%E6%9D%90%E9%85%8D%E7%BD%AE-(%E9%9F%B3%E3%83%BB%E5%8B%95%E7%94%BB))
   
 * __Fonts__  
-フォントが入るフォルダー
+フォントが入るフォルダー [(関連コマンド目録)](https://github.com/hsdk123/Light.vn/wiki/a.-%E7%B4%A0%E6%9D%90%E9%85%8D%E7%BD%AE-(%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88))
   
 * __Images__  
-背景・絵が入るフォルダー
+背景・絵が入るフォルダー [(関連コマンド目録)](https://github.com/hsdk123/Light.vn/wiki/a.-%E7%B4%A0%E6%9D%90%E9%85%8D%E7%BD%AE-(%E8%83%8C%E6%99%AF,-%E7%B5%B5,-%E8%83%8C%E6%99%AF%E9%9F%B3))
   
 * __Movies__  
-動画が入るフォルダー
+動画が入るフォルダー [(関連コマンド目録)](https://github.com/hsdk123/Light.vn/wiki/a.-%E7%B4%A0%E6%9D%90%E9%85%8D%E7%BD%AE-(%E9%9F%B3%E3%83%BB%E5%8B%95%E7%94%BB))
   
 * __Particles__  
 パーティカル効果が入るフォルダー
   
 * __Scripts__  
-スクリプトが入るフォルダー
+スクリプトが入るフォルダー [(関連コマンド目録)](https://github.com/hsdk123/Light.vn/wiki/b.-%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%EF%BC%88%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%E7%AD%89%EF%BC%89)
   
 * __SFX__  
-効果音が入るフォルダー
+効果音が入るフォルダー [(関連コマンド目録)](https://github.com/hsdk123/Light.vn/wiki/a.-%E7%B4%A0%E6%9D%90%E9%85%8D%E7%BD%AE-(%E9%9F%B3%E3%83%BB%E5%8B%95%E7%94%BB))
   
 * __Shaders__  
 特殊効果が入るフォルダー
   
 * __Voices__  
-ボイス関連素材が入るフォルダー
+ボイス関連素材が入るフォルダー [(関連コマンド目録)](https://github.com/hsdk123/Light.vn/wiki/a.-%E7%B4%A0%E6%9D%90%E9%85%8D%E7%BD%AE-(%E9%9F%B3%E3%83%BB%E5%8B%95%E7%94%BB))
   
 #####[ エンジン関連 ]
 * __export__  
