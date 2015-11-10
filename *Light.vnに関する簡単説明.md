@@ -12,6 +12,15 @@ Light.vn 1.0.1に基づいた内容となります。
 ![](https://raw.github.com/hsdk123/Light.vn/master/screenshots(tut)/light_tut151110_1.png)  
 ノベル製作の為のエディター。右にスクリプト、左にリアルタイムプレビュー画面、左下に簡易操作ボタンとコマンド目録などがあります。エディター下段にはFPSやマウス位置情報等が表示されます。
   
+__注__：Light.vnのエディターであるLightEditor.exeは.Net 4.0 fullを必要とします。
+(WinXP Service Pack 3 以上の環境で動作）
+PCに既にインストールされている場合も多いですが、もしエディター起動時問題が
+発生した場合は以下で.Net 4.0 Fullをダウンロードしてください。
+http://www.microsoft.com/en-us/download/details.aspx?id=17851
+
+Light.vnのゲームアプリケーションであるLight.exeは
+他に何かをダウンロードする必要は無く、単独で起動します。
+  
 ---
 ####プロジェクトフォルダー構成
   
