@@ -4,4 +4,4 @@
 * twitter: https://twitter.com/lightvn_online
 * メール: daegon.dhsk at outlook.com (atを@に変更)
 
-のどちらかを通じていつだって気軽にご連絡ください。  
+のどちらかを通じてお気軽にご連絡ください。  
