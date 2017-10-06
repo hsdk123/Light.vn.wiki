@@ -6,4 +6,4 @@ Light.vn のGithub Wikiです。
 * [ダウンロード](http://lightvn.net/download/)
 
 * [基礎チュートリアル](http://lightvn.net/roadmap/)
-* [サポート](http://lightvn.net/support/)
+* [マニュアル・サポート](http://lightvn.net/support/)
